@@ -50,29 +50,12 @@
 
 <h2>Selected work</h2>
 
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
+<p align="center">
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=kyoko108&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F83345253%3Fu%3D2acbb4abfd4574dd600aa2263ea87b5f36df994b%26v%3D4&repos=kyoko108%2FTraffic-Light-controller-using-verilog%2Ckyoko108%2FVending-Machine%2Ckyoko108%2FTimeDomainGating&v=recruiter-projects-1&mode=light" />
   <img src="https://www.gitskins.com/api/section/projects?username=kyoko108&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F83345253%3Fu%3D2acbb4abfd4574dd600aa2263ea87b5f36df994b%26v%3D4&repos=kyoko108%2FTraffic-Light-controller-using-verilog%2Ckyoko108%2FVending-Machine%2Ckyoko108%2FTimeDomainGating&v=recruiter-projects-1&mode=dark" width="100%" alt="108 selected projects" />
 </picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/Kyoko108/Traffic-Light-controller-using-verilog">Traffic-Light-controller-using-verilog</a></h3>
-<p>Moore FSM traffic light controller in Verilog (RED → GREEN → YELLOW) with a self-checking SystemVerilog testbench: assertions, reset injection and cov</p>
-<p><sub>SystemVerilog · ⭐ 1 · 🍴 0</sub></p>
-<p><a href="https://github.com/Kyoko108/Traffic-Light-controller-using-verilog">Read the repository →</a></p>
-</td>
-</tr>
-</table>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/Kyoko108/Vending-Machine">Vending-Machine</a></h3><p>Moore FSM vending machine controller in Verilog (₹15 product, ₹5/₹10 coins) with synchronized, edge-detected inputs. Verified by a self-checking testb</p><p><sub>Verilog · ⭐ 1</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/Kyoko108/TimeDomainGating">TimeDomainGating</a></h3><p>TimeDomainGating — MATLAB framework for time-domain gating of antenna measurements under multipath propagation, with physically-based Fresnel/Friis mu</p><p><sub>MATLAB · ⭐ 4</sub></p></td>
-</tr>
-</table>
+</p>
 
 <h2>Technical toolkit</h2>
 
