@@ -1,7 +1,7 @@
 <div align="center">
 
 <table width="100%">
-<tr>
+<tr height="260">
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · kyoko108</sub></p>
 <h1>108</h1>
@@ -65,16 +65,6 @@
   <img src="https://www.gitskins.com/api/section/stack?username=kyoko108&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F83345253%3Fu%3D2acbb4abfd4574dd600aa2263ea87b5f36df994b%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="108 technology stack" />
 </picture>
 </p>
-
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>Jupyter Notebook</strong><br /><sub>88% of public code</sub></td>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>5% of public code</sub></td>
-<td width="20%" align="center"><strong>MATLAB</strong><br /><sub>3% of public code</sub></td>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>2% of public code</sub></td>
-<td width="20%" align="center"><strong>Verilog</strong><br /><sub>1% of public code</sub></td>
-</tr>
-</table>
 
 <h2>Consistency signal</h2>
 
