@@ -1,21 +1,11 @@
 <div align="center">
 
-<table width="100%">
-<tr height="260">
-<td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · kyoko108</sub></p>
 <h1>108</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Building useful software and sharing the work in public.</p>
+<p><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;duration=3500&amp;pause=1000&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=700&amp;height=70&amp;lines=Frontend+or+full-stack+engineer;Building+useful+software+and+sharing+the+work+in+public" alt="Frontend or full-stack engineer, building useful software and sharing the work in public" /></p>
 <p><strong>● Building and sharing work in public</strong></p>
-
 <p><a href="https://github.com/kyoko108">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
 <img src="https://avatars.githubusercontent.com/u/83345253?u=2acbb4abfd4574dd600aa2263ea87b5f36df994b&amp;v=4" width="180" alt="108 GitHub avatar" />
-</td>
-</tr>
-</table>
 </div>
 
 <h2>What teams can evaluate quickly</h2>
@@ -32,15 +22,6 @@
 
 <h2>Proof at a glance</h2>
 
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>16</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>10</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>388</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>2</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
-
 <p align="center">
 <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=kyoko108"><picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=kyoko108&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F83345253%3Fu%3D2acbb4abfd4574dd600aa2263ea87b5f36df994b%26v%3D4&v=recruiter-stats-1&mode=light" />
@@ -50,12 +31,9 @@
 
 <h2>Selected work</h2>
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=kyoko108&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F83345253%3Fu%3D2acbb4abfd4574dd600aa2263ea87b5f36df994b%26v%3D4&repos=kyoko108%2FTraffic-Light-controller-using-verilog%2Ckyoko108%2FVending-Machine%2Ckyoko108%2FTimeDomainGating&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=kyoko108&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F83345253%3Fu%3D2acbb4abfd4574dd600aa2263ea87b5f36df994b%26v%3D4&repos=kyoko108%2FTraffic-Light-controller-using-verilog%2Ckyoko108%2FVending-Machine%2Ckyoko108%2FTimeDomainGating&v=recruiter-projects-1&mode=dark" width="100%" alt="108 selected projects" />
-</picture>
-</p>
+<p align="center"><a href="https://github.com/Kyoko108/Traffic-Light-controller-using-verilog">Kyoko108/Traffic-Light-controller-using-verilog</a></p>
+<p align="center"><a href="https://github.com/Kyoko108/Vending-Machine">Kyoko108/Vending-Machine</a></p>
+<p align="center"><a href="https://github.com/Kyoko108/TimeDomainGating">Kyoko108/TimeDomainGating</a></p>
 
 <h2>Technical toolkit</h2>
 
