@@ -32,14 +32,7 @@
 
 <h2>Proof at a glance</h2>
 
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>16</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>10</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>388</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>2</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
+
 
 <p align="center">
 <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=kyoko108"><picture>
